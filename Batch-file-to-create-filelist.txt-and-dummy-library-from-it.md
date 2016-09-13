@@ -1,5 +1,5 @@
 # Batch file to create filelist.txt or re-create a library from the filelist with 0 size files
-<code><pre>
+<pre><code>
 @ECHO OFF
 REM 1 - if no filelist create filelist no folders
 REM 2 - if file there restore
@@ -42,4 +42,4 @@ GOTO EXIT
 :EXIT
 ECHO Finished!
 PAUSE
-</pre></code>
+</code></pre>
