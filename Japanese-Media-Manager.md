@@ -3,7 +3,7 @@
 It uses anidb as source and uses hash info from file to determine what the show is (release included) and where it goes. So this means that shows like SOA/Fate stay night..etc are all in there own folder for each part of the series. Movies are also in there own folder since anidb treats every movie as its own show. 
 
 Renaming Script: 
-`
+<PRE><CODE>
 IF I(eng) DO ADD '%eng'
 IF I(ann);I(!eng) DO ADD '%ann'
 DO REPLACE '[' ''
@@ -26,4 +26,4 @@ DO REPLACE '?' ''
 DO REPLACE '*' '+'
 //DO REPLACE 'S0' '0'
 DO REPLACE '[%grp]' ''
-`
+</CODE></PRE>
