@@ -3,7 +3,7 @@
 @ECHO OFF
 REM 1 - if no filelist create filelist no folders
 REM 2 - if file there restore
-chcp 1252\>nul
+chcp 1252>nul
 
 IF EXIST filelist.txt goto RESTORE
 ECHO Press Enter to create listfile.txt containing all files relative path
